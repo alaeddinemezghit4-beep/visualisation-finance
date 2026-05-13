@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Streamlit
+.streamlit/
+
+# Logs
+logs/
+*.log
+
+# Archives
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
